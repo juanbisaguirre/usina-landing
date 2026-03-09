@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>USINA — Software Factory Ágil</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── WATER BACKGROUND ── -->
+  <div class="water-bg">
+    <div class="glow1"></div>
+    <div class="glow2"></div>
+    <div class="glow3"></div>
+    <svg class="water-svg" viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="wg1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#0057c8" stop-opacity="0.18"/>
+          <stop offset="100%" stop-color="#00aaff" stop-opacity="0.04"/>
+        </linearGradient>
+      </defs>
+      <!-- Wave fills -->
+      <path d="M0,420 C200,340 400,500 600,420 C800,340 1000,500 1200,420 C1320,380 1390,400 1440,420 L1440,900 L0,900 Z" fill="url(#wg1)"/>
+      <path d="M0,520 C180,460 360,580 540,520 C720,460 900,580 1080,520 C1260,460 1380,525 1440,520 L1440,900 L0,900 Z" fill="#00aaff" opacity="0.035"/>
+      <path d="M0,640 C240,590 480,690 720,640 C960,590 1200,690 1440,640 L1440,900 L0,900 Z" fill="#0057c8" opacity="0.04"/>
+      <!-- Electric flow lines -->
+      <path d="M0,180 Q360,130 720,180 T1440,180" stroke="#00aaff" stroke-width="0.9" fill="none" opacity="0.3" stroke-dasharray="10 14" style="animation: dashFlow 6s linear infinite;"/>
+      <path d="M0,340 Q360,290 720,340 T1440,340" stroke="#0057c8" stroke-width="0.7" fill="none" opacity="0.2" stroke-dasharray="7 15"  style="animation: dashFlow 10s linear infinite;"/>
+      <path d="M0,720 Q360,670 720,720 T1440,720" stroke="#33ccff" stroke-width="0.6" fill="none" opacity="0.18" stroke-dasharray="12 10" style="animation: dashFlow 8s linear infinite;"/>
+      <!-- Circuit nodes -->
+      <circle cx="360"  cy="180" r="3" fill="#00aaff" opacity="0.35"/>
+      <circle cx="720"  cy="180" r="3" fill="#00aaff" opacity="0.35"/>
+      <circle cx="1080" cy="180" r="3" fill="#00aaff" opacity="0.35"/>
+    </svg>
+  </div>
+
+  <!-- ── CUSTOM CURSOR ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ── NAV ── -->
+  <nav>
+    <a href="#" class="nav-logo">USI<span>N</span>A</a>
+    <ul class="nav-links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#ecosistema">Ecosistema</a></li>
+      <li><a href="#propuesta">Propuesta</a></li>
+    </ul>
+    <a href="#contacto" class="nav-cta">Trabajemos juntos</a>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-tag">Software Factory Ágil · Mendoza, AR</div>
+      <h1>ORDE<span class="accent">NA</span>MOS<br>LA INNO<span class="accent-e">VA</span>CIÓN</h1>
+      <p class="hero-desc">
+        Transformación digital con método. Investigamos, diseñamos, desarrollamos y optimizamos
+        soluciones tecnológicas que evolucionan de forma sostenible en el tiempo.
+      </p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn-primary">Iniciar proyecto</a>
+        <a href="#servicios" class="btn-ghost">Ver servicios</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Áreas de intervención</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">3M</div>
+          <div class="stat-label">Ciclos de nivelación</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Socios del ecosistema</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">∞</div>
+          <div class="stat-label">Escalabilidad</div>
+        </div>
+      </div>
+      <div class="hero-manifesto">
+        <p>"Convertimos desafíos tecnológicos complejos en soluciones claras, ejecutables y sostenibles."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TICKER ── -->
+  <div class="ticker">
+    <div class="ticker-inner">
+      <span class="ticker-item">Investigación tecnológica <span>///</span></span>
+      <span class="ticker-item">Desarrollo de software <span>///</span></span>
+      <span class="ticker-item">Auditoría técnica <span>///</span></span>
+      <span class="ticker-item">Optimización de sistemas <span>///</span></span>
+      <span class="ticker-item">Alpha Docere <span>///</span></span>
+      <span class="ticker-item">NÜHAB Incubadora <span>///</span></span>
+      <span class="ticker-item">Transformación digital <span>///</span></span>
+      <span class="ticker-item">Ciclos iterativos <span>///</span></span>
+      <!-- duplicate for seamless loop -->
+      <span class="ticker-item">Investigación tecnológica <span>///</span></span>
+      <span class="ticker-item">Desarrollo de software <span>///</span></span>
+      <span class="ticker-item">Auditoría técnica <span>///</span></span>
+      <span class="ticker-item">Optimización de sistemas <span>///</span></span>
+      <span class="ticker-item">Alpha Docere <span>///</span></span>
+      <span class="ticker-item">NÜHAB Incubadora <span>///</span></span>
+      <span class="ticker-item">Transformación digital <span>///</span></span>
+      <span class="ticker-item">Ciclos iterativos <span>///</span></span>
+    </div>
+  </div>
+
+  <!-- ── SERVICIOS ── -->
+  <section class="section reveal" id="servicios">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Lo que hacemos</div>
+        <h2>SERVICIOS</h2>
+      </div>
+      <div class="section-num">01</div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">[ 01 ] EXPLORACIÓN</div>
+        <div class="service-title">INVESTIGACIÓN TECNOLÓGICA</div>
+        <p class="service-desc">Exploramos el panorama tecnológico para encontrar la solución más adecuada. Análisis de viabilidad, prototipado y diseño de nuevos productos digitales.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">[ 02 ] CONSTRUCCIÓN</div>
+        <div class="service-title">DESARROLLO DE SOFTWARE</div>
+        <p class="service-desc">Construimos sistemas, integraciones y componentes tecnológicos escalables con buenas prácticas que garantizan calidad y mantenibilidad.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">[ 03 ] DIAGNÓSTICO</div>
+        <div class="service-title">AUDITORÍA TÉCNICA</div>
+        <p class="service-desc">Evaluamos arquitecturas, procesos de desarrollo, calidad de software y deuda técnica. Identificamos riesgos y oportunidades de mejora.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">[ 04 ] EVOLUCIÓN</div>
+        <div class="service-title">OPTIMIZACIÓN DE SISTEMAS</div>
+        <p class="service-desc">Refactorización, mejora de performance y profesionalización de equipos. Ordenamos procesos para que tus sistemas crezcan sin fricciones.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROCESO ── -->
+  <section class="process-section reveal" id="proceso">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Cómo trabajamos</div>
+        <h2>PROCESO ITERATIVO</h2>
+      </div>
+      <div class="section-num">02</div>
+    </div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <div class="step-title">DIAGNÓSTICO</div>
+        <p class="step-desc">Entendemos la situación actual: arquitectura, procesos, equipo y objetivos. Sin diagnóstico profundo, no hay solución efectiva.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <div class="step-title">CICLOS CORTOS</div>
+        <p class="step-desc">Avanzamos en sprints iterativos con entregas progresivas. Validación constante de resultados y transparencia total en el proceso.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <div class="step-title">TRANSFERENCIA</div>
+        <p class="step-desc">Documentamos y transferimos el conocimiento para que las soluciones evolucionen de manera sostenible en el tiempo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ECOSISTEMA ── -->
+  <section class="ecosystem-section reveal" id="ecosistema">
+    <div>
+      <div class="section-label">Nuestro ecosistema</div>
+      <h2>MÁS QUE UNA FACTORY</h2>
+      <p class="eco-desc">
+        USINA forma parte de un ecosistema que conecta formación académica, desarrollo profesional
+        y ejecución tecnológica. No solo construimos software; construimos equipos y empresas.
+      </p>
+    </div>
+    <div class="eco-cards">
+      <div class="eco-card">
+        <div class="eco-badge">ALPHA DOCERE</div>
+        <div>
+          <div class="eco-card-title">SEMILLERO DE TALENTO</div>
+          <p class="eco-card-desc">Graduados universitarios atraviesan 3 meses de nivelación profesional en entornos simulados, luego se integran a proyectos reales con equipos senior.</p>
+        </div>
+      </div>
+      <div class="eco-card">
+        <div class="eco-badge">NÜHAB</div>
+        <div>
+          <div class="eco-card-title">INCUBADORA DE INNOVACIÓN</div>
+          <p class="eco-card-desc">Articulación con incubadora de empresas. USINA aporta estructura técnica y capacidad de escalamiento a nuevas iniciativas innovadoras.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROPUESTA DE VALOR ── -->
+  <section class="value-section reveal" id="propuesta">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Por qué elegirnos</div>
+        <h2>PROPUESTA DE VALOR</h2>
+      </div>
+      <div class="section-num">04</div>
+    </div>
+    <div class="value-grid">
+      <div class="value-card">
+        <div class="value-num">// 01</div>
+        <div class="value-title">EJECUCIÓN TECNOLÓGICA SÓLIDA</div>
+        <p class="value-desc">Desarrollo y evolución de soluciones con buenas prácticas. No entregamos prototipos: entregamos software que funciona en producción.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-num">// 02</div>
+        <div class="value-title">ESTRUCTURACIÓN DE PROCESOS</div>
+        <p class="value-desc">Ordenamos el ciclo de vida del software de principio a fin. Desde la exploración hasta la operación, con método en cada etapa.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-num">// 03</div>
+        <div class="value-title">ECOSISTEMA DE TALENTO EMERGENTE</div>
+        <p class="value-desc">Equipos flexibles que combinan talento joven validado con experiencia técnica. Escala cuando necesitás, sin sacrificar calidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section class="cta-section reveal" id="contacto">
+    <div>
+      <div class="section-label">Comenzar</div>
+      <h2>¿LISTO PARA<br>TRANSFORMAR<br>TU <span style="color:var(--electric)">TECNOLOGÍA?</span></h2>
+      <p class="cta-sub">Contanos tu desafío. Arrancamos con un diagnóstico de situación sin compromiso para entender cómo podemos ayudarte.</p>
+    </div>
+    <div class="cta-right">
+      <a href="mailto:hola@usina.com" class="btn-large">Escribinos ahora</a>
+      <a href="#proceso" class="btn-outline">Ver cómo trabajamos</a>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-logo">USI<span>N</span>A</div>
+    <div class="footer-copy">© 2025 USINA Software Factory — Mendoza, Argentina</div>
+    <ul class="footer-links">
+      <li><a href="#">LinkedIn</a></li>
+      <li><a href="#">GitHub</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
