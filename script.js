@@ -5,6 +5,8 @@
 
 /* ── CUSTOM CURSOR ───────────────────────── */
 (function initCursor() {
+  // Only init cursor on non-touch devices
+  if (window.matchMedia('(hover: none)').matches) return;
   const cursor = document.getElementById('cursor');
   const ring   = document.getElementById('cursorRing');
   let rx = 0, ry = 0, mx = 0, my = 0;
@@ -16,7 +18,6 @@
     cursor.style.top  = my + 'px';
   });
 
-  // Lag ring follows cursor with lerp
   function animateRing() {
     rx += (mx - rx) * 0.13;
     ry += (my - ry) * 0.13;
@@ -26,7 +27,6 @@
   }
   animateRing();
 
-  // Scale up on interactive elements
   const interactiveSelectors = 'a, button, .service-card, .value-card, .stat-item, .eco-card, .process-step';
   document.querySelectorAll(interactiveSelectors).forEach(el => {
     el.addEventListener('mouseenter', () => {
@@ -40,6 +40,29 @@
       ring.style.width   = '38px';
       ring.style.height  = '38px';
       ring.style.opacity = '0.45';
+    });
+  });
+})();
+
+/* ── HAMBURGER MENU ──────────────────────── */
+(function initMobileMenu() {
+  const toggle = document.getElementById('navToggle');
+  const links  = document.getElementById('navLinks');
+  if (!toggle || !links) return;
+
+  toggle.addEventListener('click', () => {
+    const isOpen = links.classList.toggle('open');
+    toggle.classList.toggle('open', isOpen);
+    toggle.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+
+  // Close on link click
+  links.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      links.classList.remove('open');
+      toggle.classList.remove('open');
+      document.body.style.overflow = '';
     });
   });
 })();
